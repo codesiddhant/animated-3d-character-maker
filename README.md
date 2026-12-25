@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://www.siddhantgour.com/store/animated-3d-character-maker?utm_source=github&utm_medium=readme"><img src="https://img.shields.io/badge/Get_it_in_the_store-ff5a1f?style=for-the-badge" alt="Get it in the store"></a>
   <a href="#watch-the-guide-film"><img src="https://img.shields.io/badge/Watch_the_guide-2ee6c5?style=for-the-badge" alt="Watch the guide"></a>
-  <a href="#samples-20-characters-20-moves"><img src="https://img.shields.io/badge/20_samples-14181d?style=for-the-badge" alt="20 samples"></a>
+  <a href="#samples-20-ai-3d-characters-20-moves"><img src="https://img.shields.io/badge/20_samples-14181d?style=for-the-badge" alt="20 samples"></a>
   <a href="#meshy-vs-tripo-vs-rodin-vs-animated-3d-character-maker"><img src="https://img.shields.io/badge/Compare-14181d?style=for-the-badge" alt="Compare with Meshy, Tripo and Rodin"></a>
 </p>
 
@@ -20,9 +20,11 @@ You have a picture, a drawing or one sentence. **8 to 12 minutes later he stands
 
 It is a skill for [Claude Code](https://claude.com/claude-code). You say what you want, Claude does the work on your own NVIDIA card, looks at the result from every side and repairs it. **No credits. No monthly plan. Nobody counts your tries.**
 
+You came here looking for a **free Meshy alternative**, a **Tripo alternative** or a **Rodin (Hyper3D) alternative** for characters? This is the one where no try ever costs a credit: you get the skill once, and every 3D model after that is free of credits. [See the comparison](#meshy-vs-tripo-vs-rodin-vs-animated-3d-character-maker).
+
 <p align="center"><img src="media/hero.webp" alt="An explorer climbs out of his own drawing and dances with a robot, a T-Rex and a toad king: image to animated 3D character" width="100%"></p>
 
-## Samples: 20 characters, 20 moves
+## Samples: 20 AI 3D characters, 20 moves
 
 All made with the tools of this skill, from pictures, on one graphics card. Every one of them carries the same skeleton and the same moves, in one file.
 
@@ -107,7 +109,7 @@ Need another one? Bring it from Mixamo with your own Adobe account and say: *put
 <p align="center"><img src="media/faces-that-act.webp" alt="Five 3D characters, each calm, happy, surprised, angry, sad, laughing and with the eyes shut: face shapes in the GLB file" width="100%"></p>
 <p align="center"><img src="media/acts.webp" alt="A 3D snow giant is happy, surprised and angry, then he talks" width="100%"></p>
 
-## From picture to 3D character
+## Image to 3D character in 8 to 12 minutes
 
 <p align="center"><img src="media/picture-to-3d-character.webp" alt="Above four drawn pictures of a snow giant, below the finished 3D character from the same four sides" width="100%"></p>
 
@@ -168,7 +170,7 @@ All four turn a picture into a 3D model. The difference is what lands on your di
 | **Face** | 15 face shapes: blink, brows, smile, open mouth and more |
 | **Opens in** | Blender and three.js (tested), and other programs that read GLB or FBX, such as game engines |
 
-## What people make with it
+## What people make with it: games, films, mascots, websites
 
 - **Game characters:** a rigged hero, a village of side characters, monsters with a zombie walk
 - **Animated films, Shorts and Reels:** the same actor in every shot. With the [3D Animator](https://www.siddhantgour.com/store/3d-animator?utm_source=github&utm_medium=readme) skill he even talks with any voice you give him: his mouth moves with it
@@ -188,37 +190,48 @@ It makes everybody who stands on two legs: people, robots, monsters, a bear, a d
 
 ## Questions people ask
 
-**Is there a free Meshy alternative?**
+### Is there a free Meshy alternative?
+
 Free of credits: yes, this one. You pay for the skill once, and after that every character, every retry and every new hat costs you no credit at all. There is no monthly plan that eats your unused rest at the end of the month.
 
-**And a free Tripo alternative, or a free Rodin (Hyper3D) alternative?**
+### Is there a free Tripo alternative, or a free Rodin (Hyper3D) alternative?
+
 Same answer. One payment, then as many image-to-3D characters as your graphics card can make.
 
-**Where do I get free 3D models?**
+### Where do I get free 3D models?
+
 There are many free 3D models on the web, and everybody has the same ones. This makes the one that nobody else has: yours, from your own picture, already rigged and animated.
 
-**Free 3D AI modeling: what do I really pay?**
+### Free 3D AI modeling: what do I really pay?
+
 The skill once, your Claude plan and the electricity. The programs and the AI models it runs on your card cost nothing.
 
-**Can AI make a rigged 3D character from an image?**
+### Can AI make a rigged 3D character from an image?
+
 Yes. That is exactly what it does: image to 3D, auto rigging with 54 bones, and 71 animations, in one run.
 
-**Image to GLB or image to FBX?**
+### Image to GLB or image to FBX?
+
 Both, from the same run.
 
-**Text to 3D character?**
+### Text to 3D character?
+
 Yes. One sentence is enough: the skill turns it into the text for ChatGPT or Gemini, the pictures come back, and the pictures become the character.
 
-**Does it run locally?**
+### Does it run locally?
+
 All the 3D work stays on your own machine, or on the one you rent. Nothing is uploaded to a 3D website.
 
-**Do I need Blender skills?**
+### Do I need Blender skills?
+
 No. You talk to Claude: *the hat goes through his hair, repair it.* Claude uses Blender for you.
 
-**May I sell games and films with my characters?**
+### May I sell games and films with my characters?
+
 Yes. What you make with it is yours, also for paid work.
 
-**Where is the code?**
+### Where is the code?
+
 Not here. This repository holds the description, the samples and the guide. The skill itself is in the **[store](https://www.siddhantgour.com/store/animated-3d-character-maker?utm_source=github&utm_medium=faq)**.
 
 Something else? Open an [issue](../../issues) or write to talk@siddhantgour.com.
