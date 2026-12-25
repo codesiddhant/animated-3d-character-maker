@@ -181,7 +181,7 @@ All four turn a picture into a 3D model. The difference is what lands on your di
 ## What you need
 
 - Claude Code with a plan of your own
-- A Linux computer with an NVIDIA card of 24 GB, yours or a rented one (made and measured on an RTX 5090). Your laptop can start it from anywhere, and the finished character opens on every computer
+- A Linux computer with an NVIDIA card: 16 GB of video memory at least, 24 GB is comfortable, yours or a rented one (measured on an RTX 5090, also with only 16 GB of it free). Your laptop can start it from anywhere, and the finished character opens on every computer
 - 60 GB of free disk. The free programs it works with (Blender, ComfyUI, Node.js) and the open models are checked for you
 - ChatGPT or Gemini for the pictures, or your own pencil
 - In the European Union, please [write to us](https://www.siddhantgour.com/contact) before you buy: one of the open models is not offered for download there

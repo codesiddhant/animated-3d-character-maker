@@ -16,7 +16,7 @@ The guide to the **Animated 3D Character Maker**, step by step: from an image to
 ![A Linux computer, an NVIDIA card with 24 GB, a laptop that starts it](../media/guide/02-what-you-need.jpg)
 
 - **Claude Code**, with a plan of your own.
-- **A Linux computer with an NVIDIA card of 24 GB.** Yours, or a rented one. The laptop in front of you can run it from there.
+- **A Linux computer with an NVIDIA card.** 16 GB of video memory at least, 24 GB is comfortable. Yours, or a rented one. The laptop in front of you can run it from there.
 - **60 GB of free disk** for the free programs and the open models. The skill checks them and says what is missing.
 - **ChatGPT or Gemini** for the pictures, or your own pencil.
 
